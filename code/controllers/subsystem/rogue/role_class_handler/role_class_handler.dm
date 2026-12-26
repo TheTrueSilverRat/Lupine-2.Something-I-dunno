@@ -84,7 +84,7 @@ SUBSYSTEM_DEF(role_class_handler)
 		return
 	var/client_ckey = H.client.ckey
 	if(!register_id)
-		if(H.job == "Towner")
+		if(H.job == TITLE_SMIOR) //LUPINE PASS EDIT
 			register_id = "towner"
 	// insure they somehow aren't closing the datum they got and opening a new one w rolls
 	var/datum/class_select_handler/GOT_IT = class_select_handlers[client_ckey]

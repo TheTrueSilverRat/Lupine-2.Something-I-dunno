@@ -42,7 +42,7 @@
 		if(C.prefs.chat_toggles & CHAT_PRAYER)
 			to_chat(C, type = MESSAGE_TYPE_PRAYER, html = msg)
 			if(C.prefs.toggles & SOUND_PRAYERS)
-				if(usr.job == "Priest")
+				if(usr.job == TITLE_PRIEST)
 					SEND_SOUND(C, sound('sound/pray.ogg'))
 
 	for(var/mob/M in GLOB.dead_mob_list)
