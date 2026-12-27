@@ -14,7 +14,7 @@
 		"Grand Duchess",
 		"Consort",
 		"Marshal",
-		"Bandit",
+		TITLE_RAIDER,
 		"Bishop",
 		"Acolyte",
 		"Martyr",
@@ -38,7 +38,7 @@
 		"Wretch",
 		"Veteran",
 		"Knight Captain",
-		"Bandit"
+		TITLE_RAIDER
 	)
 
 	base_antags = 2

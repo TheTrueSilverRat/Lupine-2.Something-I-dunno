@@ -41,13 +41,13 @@ SUBSYSTEM_DEF(familytree)
 	var/list/royal_jobs = list("Grand Duke", "Grand Duchess", "Consort", "Prince", "Princess")
 	//These jobs are excluded from AddLocal()
 	var/list/excluded_jobs = list(
-		"Grand Duke",
+		TITLE_HERSIR,
 		"Grand Duchess",
 		"Consort",
 		"Suitor",
 		"Hand",
 		"Prince",
-		"Bandit",
+		TITLE_RAIDER,
 		"Absolver",
 		"Orthodoxist",
 		"Inquisitor",

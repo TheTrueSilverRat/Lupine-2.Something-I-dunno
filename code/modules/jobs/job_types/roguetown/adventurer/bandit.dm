@@ -1,5 +1,5 @@
 /datum/job/roguetown/bandit //pysdon above there's like THREE bandit.dms now I'm so sorry. This one is latejoin bandits, the one in villain is the antag datum, and the one in the 'antag' folder is an old adventurer class we don't use. Good luck!
-	title = "Bandit"
+	title = TITLE_RAIDER
 	flag = BANDIT
 	department_flag = WANDERERS
 	faction = "Station"
@@ -63,7 +63,7 @@
 		var/datum/antagonist/new_antag = new /datum/antagonist/bandit()
 		H.mind.add_antag_datum(new_antag)
 		H.grant_language(/datum/language/thievescant)
-		H.choose_name_popup("BANDIT")
+		H.choose_name_popup(TITLE_RAIDER)
 		bandit_select_bounty(H)
 		var/datum/antagonist/bandit/bandit_datum = H.mind.has_antag_datum(/datum/antagonist/bandit)
 		bandit_datum?.show_briefing(H)

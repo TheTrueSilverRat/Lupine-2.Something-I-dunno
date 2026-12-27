@@ -193,7 +193,7 @@ GLOBAL_LIST_INIT(wanderer_positions, list(
 ))
 
 GLOBAL_LIST_INIT(villain_positions, list(
-	"Bandit",
+	TITLE_RAIDER,
 	"Wretch",
 	"Gnoll",
 	"Assassin",
@@ -227,7 +227,7 @@ GLOBAL_LIST_INIT(roguefight_positions, list(
 GLOBAL_LIST_INIT(foreign_positions, list(
 	"Adventurer",
 	"Mercenary",
-	"Bandit",
+	TITLE_RAIDER,
 	"Wretch",
 	"Inquisitor",
 	"Suitor",

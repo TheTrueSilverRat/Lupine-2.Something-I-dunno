@@ -22,7 +22,7 @@
 			continue
 		if(!H.patron || !istype(H.patron, /datum/patron/inhumen/matthios))
 			continue
-		if(istype(H.mind?.assigned_role, /datum/job/roguetown/bandit) || H.job == "Bandit")
+		if(istype(H.mind?.assigned_role, /datum/job/roguetown/bandit) || H.job == TITLE_RAIDER)
 			continue
 		if(H.get_skill_level(/datum/skill/misc/stealing) < 2)
 			continue

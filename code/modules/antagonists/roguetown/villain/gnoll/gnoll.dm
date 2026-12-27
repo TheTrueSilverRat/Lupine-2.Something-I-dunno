@@ -46,7 +46,7 @@
 		"Acolyte" = TRUE,
 		"Vanguard" = TRUE,
 		"City Guard" = TRUE,
-		"Bandit" = TRUE,
+		TITLE_RAIDER = TRUE,
 		"Watch Captain" = TRUE,
 		"Master Warden" = TRUE,
 		"Knight Captain" = TRUE,

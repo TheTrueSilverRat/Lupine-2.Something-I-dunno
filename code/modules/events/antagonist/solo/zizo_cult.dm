@@ -17,7 +17,7 @@
 	weight = 0
 
 	restricted_roles = list(
-		"Grand Duke",
+		TITLE_HERSIR,
 		"Grand Duchess",
 		"Consort",
 		"Prince",
@@ -31,10 +31,10 @@
 		"Inquisitor",
 		"Orthodoxist",
 		"Absolver",
-		"Court Magician",
+		TITLE_VALA,
 		"Wretch",
-		"Bandit",
-		"Knight",
+		TITLE_RAIDER,
+		TITLE_STELLARI,
 		"Knight Captain",
 		"Man at Arms",
 		"Sergeant",

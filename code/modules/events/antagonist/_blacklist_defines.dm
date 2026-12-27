@@ -15,7 +15,7 @@
 		"Absolver",\
 		"Veteran",\
 		"Bathmaster",\
-		"Bandit",\
+		TITLE_RAIDER,\
 		"Guildmaster",\
 		"Court Magician",\
 		"Keeper",\
