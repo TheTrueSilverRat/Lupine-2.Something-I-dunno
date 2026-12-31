@@ -38,7 +38,7 @@
 			continue
 		if(!human_mob.patron || !istype(human_mob.patron, /datum/patron/inhumen/matthios))
 			continue
-		if(istype(human_mob.mind?.assigned_role, /datum/job/roguetown/bandit) || human_mob.job == "Bandit")
+		if(istype(human_mob.mind?.assigned_role, /datum/job/roguetown/bandit) || human_mob.job == TITLE_RAIDER)
 			continue
 		if(human_mob.get_skill_level(/datum/skill/misc/stealing) < 2)
 			continue

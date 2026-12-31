@@ -22,7 +22,7 @@
 		if("Inquisitor", "Absolver", "Orthodoxist")
 			return "INQUISITION"
 		// Antagonists, outcasts, captives and non-town roles - civically dead.
-		if("Wretch", "Bandit", "Lunatic", "Assassin", "Gnoll", "Goblin", "Prisoner (Town)", "Tester")
+		if("Wretch", TITLE_RAIDER, "Lunatic", "Assassin", "Gnoll", "Goblin", "Prisoner (Town)", "Tester")
 			return "EXCLUDED"
 		if("Chieftain", "Tribe Chieftess", "Tribal Guard", "Tribal Rabble", "Tribal Shaman", "Tribal Villager")
 			return "EXCLUDED"

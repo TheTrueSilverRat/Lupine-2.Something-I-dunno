@@ -1236,7 +1236,7 @@
 		return
 	if(slot == SLOT_NECK)
 		active_item = TRUE
-		if(user.mind.special_role == "Bandit")
+		if(user.mind.special_role == TITLE_RAIDER)
 			to_chat(user, span_suppradio("The Hoardmaster's wishes begin to mingle with my own. A sense of immense <b>greed</b> fills my mind."))
 			user.change_stat(STATKEY_LCK, 2)
 			user.add_stress(/datum/stressevent/dragon_scale)
@@ -1255,7 +1255,7 @@
 	if(!active_item)
 		return
 	active_item = FALSE
-	if(user.mind.special_role == "Bandit")
+	if(user.mind.special_role == TITLE_RAIDER)
 		to_chat(user, span_monkeyhive("The Hoardmaster's grip upon my mind lessens. Was I not enough? I can feel the disappointment."))
 		user.change_stat(STATKEY_LCK, -2)
 		user.remove_stress(/datum/stressevent/dragon_scale)

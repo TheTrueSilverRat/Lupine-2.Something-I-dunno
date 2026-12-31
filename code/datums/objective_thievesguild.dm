@@ -49,7 +49,7 @@
 	valid_roles = list(TITLE_HERSIR, "Prince", TITLE_PRIEST, "Priestess", "Councillor", "Acolyte", "Inquisitor", "Merchant", "Town Elder", TITLE_HAMLET_SMITH, "Steward", "Clerk")
 	var/list/strong_combat_roles
 	strong_combat_roles = list(TITLE_STELLARI, "Marshal", "Knight Captain", TITLE_DRENGIR, "Sergeant", TITLE_SKOGAMOR, "Watchman", "Squire", "Dungeoneer", TITLE_MERC, TITLE_BURGMEISTER)
-	candidates = list()
+	var/list/candidates = list()
 	var/list/available_roles = list()
 	for(var/client/C in GLOB.clients)
 		var/mob/living/carbon/human/H
