@@ -8,8 +8,8 @@
 	flag = CHAPLAIN
 	department_flag = COURTIERS
 	faction = "Station"
-	total_positions = 1
-	spawn_positions = 1
+	total_positions = 0
+	spawn_positions = 0
 
 	allowed_races = ACCEPTED_RACES
 	allowed_patrons = COURTCHAPLAIN_PATRONS

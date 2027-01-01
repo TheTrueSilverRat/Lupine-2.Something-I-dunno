@@ -1,16 +1,15 @@
 /datum/job/roguetown/knight
-	title = "Knight"
+	title = TITLE_STELLARI
 	flag = KNIGHT
 	department_flag = NOBLEMEN
 	faction = "Station"
 	total_positions = 2
 	spawn_positions = 2
-	allowed_races = RACES_TOLERATED_UP
+	allowed_races = RACES_KEEP
 	allowed_sexes = list(MALE, FEMALE)
 	allowed_ages = list(AGE_ADULT, AGE_MIDDLEAGED, AGE_OLD)
-	tutorial = "Having proven yourself both loyal and capable, you have been knighted to serve the realm as the royal family's sentry. \
-	You listen to your Liege, the Marshal, and the Knight Captain, defending your Lord and realm - the last beacon of chivalry in these dark times. \
-	You're wholly dedicated to the standing Regent and their safety. Do not fail."
+	tutorial = "You are an elite warrior noble serving under your hersir and jarl, and you are respected by your subordinates for your achievements in combat.\
+				You command a squad of roughly four drengir to enact the will of your masters, and you do so with brutal efficiency."
 	display_order = JDO_KNIGHT
 	whitelist_req = TRUE
 	outfit = /datum/outfit/job/roguetown/knight
