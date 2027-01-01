@@ -30,6 +30,9 @@ GLOBAL_LIST_EMPTY(noticeboard_listings)
 	"Grand Duke", \
 	"Guildmaster", \
 	"Head Physician", \
+	TITLE_MERC_CAP, \
+	TITLE_BURGMEISTER, \
+	TITLE_PRIEST, \
 )
 
 #define NOTICEBOARD_AUTHORITY_ROLES list( \
@@ -51,4 +54,7 @@ GLOBAL_LIST_EMPTY(noticeboard_listings)
 	"Retainer", \
 	"Baron", \
 	"Consort", \
+	TITLE_MERC_CAP, \
+	TITLE_BURGMEISTER, \
+	TITLE_PRIEST, \
 )

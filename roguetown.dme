@@ -2255,6 +2255,7 @@
 #include "code\modules\jobs\job_types\roguetown\Inquisition\puritanclasses\arbiter.dm"
 #include "code\modules\jobs\job_types\roguetown\Inquisition\puritanclasses\inspector.dm"
 #include "code\modules\jobs\job_types\roguetown\Inquisition\puritanclasses\ordinator.dm"
+#include "code\modules\jobs\job_types\roguetown\mercenaries\merc_captain.dm"
 #include "code\modules\jobs\job_types\roguetown\mercenaries\mercenary.dm"
 #include "code\modules\jobs\job_types\roguetown\mercenaries\classes\atgervi.dm"
 #include "code\modules\jobs\job_types\roguetown\mercenaries\classes\blackoak.dm"

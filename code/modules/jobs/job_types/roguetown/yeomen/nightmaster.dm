@@ -30,9 +30,11 @@
 		/datum/advclass/bathmaster
 	)
 
-/datum/advclass/bathmaster
-	name = "Bathmaster"
+/datum/advclass/bathmaster/merc_captain
+	name = TITLE_MERC_CAP
 	tutorial = "You are renting out the bathhouse in a joint operation with the Innkeep. You provide security for the bathwenches and help them to find work--when you're not being a trouble-making rake that others suffer to tolerate."
+	allowed_sexes = list(MALE, FEMALE)
+	outfit = /datum/outfit/job/roguetown/niteman
 	outfit = /datum/outfit/job/roguetown/niteman/basic
 	category_tags = list(CTAG_BATHMOM)
 	subclass_languages = list(/datum/language/thievescant)

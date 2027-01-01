@@ -129,7 +129,7 @@
 	var/list/data = list()
 	var/mob/living/carbon/human/H = user
 	var/can_read = istype(H) ? H.can_read(src, TRUE) : FALSE
-	var/is_proprietor = istype(H) && (H.job in list("Bathmaster","Bathhouse Attendant"))
+	var/is_proprietor = istype(H) && (H.job in list("Bathmaster","Bathhouse Attendant", TITLE_MERC_CAP))
 	var/dodging = (upgrade_flags & UPGRADE_NOTAX) ? TRUE : FALSE
 	data["motto"] = motto
 	data["budget"] = budget
@@ -220,7 +220,7 @@
 				budget = 0
 			return TRUE
 		if("toggle_tax")
-			if(!(H.job in list("Bathmaster","Bathhouse Attendant")))
+			if(!(H.job in list("Bathmaster","Bathhouse Attendant", TITLE_MERC_CAP)))
 				return TRUE
 			if(upgrade_flags & UPGRADE_NOTAX)
 				upgrade_flags &= ~UPGRADE_NOTAX
@@ -372,6 +372,7 @@ SUBSYSTEM_DEF(BMtreasury)
 	else
 		brassface.budget += amt_to_generate
 		send_ooc_note("Income from smuggling hoard to the BRASSFACE: +[amt_to_generate]", job = "Bathmaster")
+		send_ooc_note("Income from smuggling hoard to the BRASSFACE: +[amt_to_generate]", job = TITLE_MERC_CAP)
 	if(amt_to_generate > 0)
 		add_hoard_log("payout", "Income from smuggling hoard", amt_to_generate)
 	record_round_statistic(STATS_BATHMATRON_VAULT_TOTAL_REVENUE, amt_to_generate)

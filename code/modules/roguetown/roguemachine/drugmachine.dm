@@ -122,7 +122,7 @@
 	var/list/data = list()
 	var/mob/living/carbon/human/H = user
 	var/can_read = istype(H) ? H.can_read(src, TRUE) : FALSE
-	var/is_proprietor = istype(H) && H.job == "Bathmaster"
+	var/is_proprietor = istype(H) && (H.job in list("Bathmaster", TITLE_MERC_CAP))
 	var/dodging = (drugrade_flags & DRUGRADE_NOTAX) ? TRUE : FALSE
 	data["motto"] = motto
 	data["budget"] = budget
@@ -224,7 +224,7 @@
 			H.put_in_hands(I)
 			return TRUE
 		if("toggle_tax")
-			if(H.job != "Bathmaster")
+			if(H.job != "Bathmaster" || TITLE_MERC_CAP)
 				return TRUE
 			if(drugrade_flags & DRUGRADE_NOTAX)
 				drugrade_flags &= ~DRUGRADE_NOTAX
@@ -233,7 +233,7 @@
 			playsound(loc, 'sound/misc/beep.ogg', 100, FALSE, -1)
 			return TRUE
 		if("unlock_cut")
-			if(H.job != "Bathmaster")
+			if(H.job != "Bathmaster" || TITLE_MERC_CAP)
 				return TRUE
 			var/level = "[params["level"]]"
 			if(level == "a")
@@ -259,7 +259,7 @@
 			playsound(loc, 'sound/misc/beep.ogg', 100, FALSE, -1)
 			return TRUE
 		if("withdraw_cut")
-			if(H.job != "Bathmaster")
+			if(H.job != "Bathmaster" || TITLE_MERC_CAP)
 				return TRUE
 			if(secret_budget < 1)
 				say("There is no mammon to move, Master.")

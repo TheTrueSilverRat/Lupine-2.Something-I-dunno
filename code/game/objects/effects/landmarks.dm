@@ -317,6 +317,10 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	name = "Bathmaster"
 	icon_state = "arrow"
 
+/obj/effect/landmark/start/merc_captain
+	name = TITLE_MERC_CAP
+	icon_state = "arrow"
+
 /obj/effect/landmark/start/nightmaiden
 	name = "Bathhouse Attendant"
 	icon_state = "arrow"
