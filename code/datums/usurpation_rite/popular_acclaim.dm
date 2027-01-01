@@ -39,7 +39,7 @@ The dead has no voice in this. The world is not progressive enough for that.
 	if(HAS_TRAIT(user, TRAIT_ROTMAN) || (user.mob_biotypes & MOB_UNDEAD))
 		return FALSE
 	// Bandits and outlaws can invoke, including outlawed nobles
-	if(user.job == "Bandit" || HAS_TRAIT(user, TRAIT_OUTLAW))
+	if(user.job == TITLE_RAIDER || HAS_TRAIT(user, TRAIT_OUTLAW))
 		return TRUE
 	// Peasants and sidefolk can invoke
 	if(user.job in GLOB.peasant_positions)
@@ -127,7 +127,7 @@ The dead has no voice in this. The world is not progressive enough for that.
 
 /// Returns the vote weight: outlaws/bandits count double, everyone else single.
 /datum/usurpation_rite/popular_acclaim/proc/get_vote_weight(mob/living/carbon/human/person)
-	if(person.job == "Bandit" || HAS_TRAIT(person, TRAIT_OUTLAW))
+	if(person.job == TITLE_RAIDER|| HAS_TRAIT(person, TRAIT_OUTLAW))
 		return ACCLAIM_VOTE_OUTLAW
 	return ACCLAIM_VOTE_CITIZEN
 

@@ -1,6 +1,6 @@
 /// One tier of the band-wide hoard. Completed once the whole band has offered target_amount to the idol.
 /datum/objective/bandit_hoard
-	name = "bandit hoard"
+	name = "\improper raider hoard"
 	martyr_compatible = TRUE
 	/// Shown in the objective, the briefing bar and the round-end summary
 	var/tier_name

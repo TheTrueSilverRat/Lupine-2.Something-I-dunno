@@ -132,7 +132,7 @@ GLOBAL_LIST_EMPTY(priest_swap_timers)
 	if(H.age == AGE_OLD)
 		H.adjust_skillrank_up_to(/datum/skill/magic/holy, 6, TRUE)
 
-	add_verb(H, /mob/living/carbon/human/proc/coronate_lord)
+	//add_verb(H, /mob/living/carbon/human/proc/coronate_lord)
 	add_verb(H, /mob/living/carbon/human/proc/churchannouncement)
 	add_verb(H, /mob/living/carbon/human/proc/churchexcommunicate) //your button against clergy
 	add_verb(H, /mob/living/carbon/human/proc/churchpriestcurse) //snowflake priests button. Will not sacrifice them
@@ -264,7 +264,7 @@ Wrestling and Fistfighting start at level 2."}, "Bishop Doctrine", "Loyalist", "
 	for(var/mob/living/carbon/human/HU in get_step(src, src.dir))
 		if(!HU.mind)
 			continue
-		if(HU.mind.assigned_role == "Grand Duke")
+		if(HU.mind.assigned_role == TITLE_HERSIR)
 			continue
 		if(!HU.head)
 			continue
@@ -275,9 +275,9 @@ Wrestling and Fistfighting start at level 2."}, "Bishop Doctrine", "Loyalist", "
 		var/emeritus_title = "[SSticker.rulertype || "Duke"] Emeritus"
 		for(var/mob/living/carbon/human/HL in GLOB.human_list)
 			if(HL.mind)
-				if(HL.mind.assigned_role == "Grand Duke")
-					HL.mind.assigned_role = "Towner" //So they don't get the innate traits of the king
-			if(HL.job == "Grand Duke")
+				if(HL.mind.assigned_role == TITLE_HERSIR)
+					HL.mind.assigned_role = TITLE_SMIOR //So they don't get the innate traits of the king
+			if(HL.job == TITLE_HERSIR)
 				HL.job = emeritus_title
 
 		//Coronate new King (or Queen)

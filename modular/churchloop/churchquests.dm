@@ -329,7 +329,7 @@
 
 	if("assigned_role" in H.mind.vars && istext(H.mind.vars["assigned_role"]))
 		var/rn = lowertext("[H.mind.vars["assigned_role"]]")
-		if(findtext(rn, "bandit") || findtext(rn, "wretch"))
+		if(findtext(rn, TITLE_RAIDER) || findtext(rn, "wretch"))
 			return TRUE
 
 	return FALSE

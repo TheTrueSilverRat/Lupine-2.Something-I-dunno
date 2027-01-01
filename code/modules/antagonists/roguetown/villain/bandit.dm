@@ -1,10 +1,10 @@
 /datum/antagonist/bandit
-	name = "Bandit"
-	roundend_category = "bandits"
-	antagpanel_category = "Bandit"
+	name = TITLE_RAIDER
+	roundend_category = "Raiders"
+	antagpanel_category = "Raiders"
 	job_rank = ROLE_BANDIT
 	antag_hud_type = ANTAG_HUD_BANDIT
-	antag_hud_name = "bandit_hud"
+	antag_hud_name = "raider_hud"
 	confess_lines = list(
 		"FREEDOM!!!",
 		"I WILL NOT LIVE IN YOUR WALLS!",
@@ -27,7 +27,7 @@
 		return span_boldnotice("Another free man. My ally.")
 
 /datum/antagonist/bandit/on_gain()
-	owner.special_role = "Bandit"
+	owner.special_role = TITLE_RAIDER
 	//owner.assigned_role = "Bandit"
 	// Every offering credits every bandit, so a latecomer starts with what they would hold had they been here all round
 	favor += SSmapping.retainer.bandit_contribute
@@ -73,7 +73,7 @@
 	owner.unknow_all_people()
 	for(var/datum/mind/MF in get_minds())
 		owner.become_unknown_to(MF)
-	for(var/datum/mind/MF in get_minds("Bandit"))
+	for(var/datum/mind/MF in get_minds(TITLE_RAIDER))
 		owner.i_know_person(MF)
 		owner.person_knows_me(MF)
 

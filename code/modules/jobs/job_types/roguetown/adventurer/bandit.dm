@@ -1,5 +1,5 @@
 /datum/job/roguetown/bandit //pysdon above there's like THREE bandit.dms now I'm so sorry. This one is latejoin bandits, the one in villain is the antag datum, and the one in the 'antag' folder is an old adventurer class we don't use. Good luck!
-	title = "Bandit"
+	title = TITLE_RAIDER
 	flag = BANDIT
 	department_flag = WANDERERS
 	faction = "Station"
@@ -7,9 +7,8 @@
 	spawn_positions = 0
 	antag_job = TRUE
 	allowed_races = RACES_ALL_KINDS
-	tutorial = "At some point in your lyfe, you'd fallen to the wrong side of the carriage. Whether by butchery or finesse, you're known throughout the land. \
-	Yet one of many faces in a tavern, hung up on a wall. A tale told by the locals. Now, you lyve in a camp with your fellows, to avoid an unpleasant end."
-
+	tutorial = "You are raider whose tribe has controlled the land well before the lupian menace arrived.  \
+				They certainly made things harder for the tribes, but there are still travelers to plunder and capture."
 	outfit = null
 	outfit_female = null
 
@@ -63,7 +62,7 @@
 		var/datum/antagonist/new_antag = new /datum/antagonist/bandit()
 		H.mind.add_antag_datum(new_antag)
 		H.grant_language(/datum/language/thievescant)
-		H.choose_name_popup("BANDIT")
+		H.choose_name_popup(TITLE_RAIDER)
 		bandit_select_bounty(H)
 		var/datum/antagonist/bandit/bandit_datum = H.mind.has_antag_datum(/datum/antagonist/bandit)
 		bandit_datum?.show_briefing(H)

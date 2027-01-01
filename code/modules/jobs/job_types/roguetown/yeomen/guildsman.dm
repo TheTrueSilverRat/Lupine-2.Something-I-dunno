@@ -1,18 +1,17 @@
 // Guildsman. Replacement class for the Blacksmith, Artificer.
 // But also includes a Mason-Architect.
 /datum/job/roguetown/guildsman
-	title = "Guildsman"
+	title = TITLE_HAMLET_SMITH
 	flag = GUILDSMAN
 	department_flag = YEOMEN
 	faction = "Station"
-	total_positions = 4
-	spawn_positions = 4
+	total_positions = 2
+	spawn_positions = 2
 	advclass_cat_rolls = list(CTAG_GUILDSMEN = 20)
 	social_rank = SOCIAL_RANK_YEOMAN
 	allowed_races = ACCEPTED_RACES
 
-	tutorial = "You are a member of the Duchy's Guild of Crafts, a massive guild formed to represent the interests of all craftsmen in the township.\
-	As a Guildsman, you hail from the three most important constituent guilds: The Smith's Guild, the Artificer's Guild, and the Architect's Guild. The Guildsmaster has sway over you, but it is not absolute."
+	tutorial = "You’re the hamlet’s master smith.  Where you might have once made horseshoes and nails, you now smith weapons and armor.  The influx of adventurers has certainly proved profitable."
 
 	outfit = /datum/outfit/job/roguetown/guildsman
 	selection_color = JCOLOR_YEOMAN

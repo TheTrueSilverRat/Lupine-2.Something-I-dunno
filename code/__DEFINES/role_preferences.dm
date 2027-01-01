@@ -10,7 +10,7 @@
 #define ROLE_WEREWOLF			"Werewolf"
 #define ROLE_VAMPIRE			"Vampire"
 #define ROLE_NBEAST				"Vampire Lord"
-#define ROLE_BANDIT				"Bandit"
+#define ROLE_BANDIT				"Raider"
 #define ROLE_ASSASSIN			"Assassin"
 #define ROLE_ZIZOIDCULTIST		"Zizoid Cultist"
 #define ROLE_DELF				"Dark Elf"

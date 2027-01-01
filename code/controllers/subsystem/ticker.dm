@@ -71,7 +71,7 @@ SUBSYSTEM_DEF(ticker)
 	/// Short form for casual references (e.g. "Duchy", "Republic"). Changed by usurpation rites.
 	var/realm_type_short = "Duchy"
 	/// Reports the current ruler's display name
-	var/rulertype = "Grand Duke"
+	var/rulertype = TITLE_HERSIR 
 	/// The current ruling mob
 	var/rulermob = null
 	/// Current regent mob
@@ -774,7 +774,7 @@ SUBSYSTEM_DEF(ticker)
 /datum/controller/subsystem/ticker/proc/set_ruler_mob(mob/newruler)
 	rulermob = newruler
 	had_ruler = TRUE
-	var/datum/job/lord_job = SSjob.GetJob("Grand Duke")
+	var/datum/job/lord_job = SSjob.GetJob(TITLE_HERSIR)
 	if(should_wear_femme_clothes(rulermob))
 		SSticker.rulertype = lord_job?.f_title || lord_job.title
 	else

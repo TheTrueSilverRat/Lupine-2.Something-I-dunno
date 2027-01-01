@@ -1,5 +1,5 @@
 /datum/job/roguetown/magician
-	title = "Court Magician"
+	title = TITLE_VALA
 	flag = WIZARD
 	department_flag = COURTIERS
 	selection_color = JCOLOR_COURTIER
@@ -7,13 +7,13 @@
 	total_positions = 1
 	spawn_positions = 1
 
-	allowed_races = RACES_NO_CONSTRUCT		//Nobility, no construct
+	allowed_races = RACES_KEEP
 	allowed_sexes = list(MALE, FEMALE)
 	spells = list()
 	display_order = JDO_MAGICIAN
-	tutorial = "Your creed is one dedicated to the conquering of the arcane arts and the constant thrill of knowledge. \
-		You owe your life to the Lord, for it was his coin that allowed you to continue your studies in these dark times. \
-		In return, you have proven time and time again as justicar and trusted advisor to their reign."
+	tutorial = "You are skilled in magic, divination, and the alchemical arts.  \
+				You may speak softly, but your word carries equal weight to the hersir's, even if he is your superior. \
+				 Use your skills in the secret arts to aid in defending the fort and acquiring new targets."
 	outfit = /datum/outfit/job/roguetown/magician
 	whitelist_req = TRUE
 	give_bank_account = 47
@@ -32,12 +32,10 @@
 	)
 
 /datum/advclass/courtmage
-	name = "Court Magician"
-	tutorial = "Your creed is one dedicated to the conquering of the arcane arts and the constant thrill of knowledge. \
-		You owe your life to the Lord, for it was his coin that allowed you to continue your studies in these dark times. \
-		In return, you have proven time and time again as justicar and trusted advisor to their reign. You operate \
-		within the University of Ferentia, sharing authority jointly with the Head Physician; their realm is the study \
-		of the mundane body, whereas you have authority over all things arcane."
+	name = TITLE_VALA
+	tutorial = "You are skilled in magic, divination, and the alchemical arts.  \
+				You may speak softly, but your word carries equal weight to the hersir's, even if he is your superior. \
+				 Use your skills in the secret arts to aid in defending the fort and acquiring new targets."
 	outfit = /datum/outfit/job/roguetown/magician/basic
 
 	subclass_mage_aspects = list("mastery" = TRUE, "major" = 2, "minor" = 3, "utilities" = 9, "ward" = TRUE)

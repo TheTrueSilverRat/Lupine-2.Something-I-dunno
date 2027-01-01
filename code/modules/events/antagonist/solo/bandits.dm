@@ -25,14 +25,14 @@
 	var/leader = FALSE
 
 /datum/round_event/antagonist/solo/bandits/start()
-	var/datum/job/bandit_job = SSjob.GetJob("Bandit")
+	var/datum/job/bandit_job = SSjob.GetJob(TITLE_RAIDER)
 	bandit_job.total_positions = length(setup_minds)
 	bandit_job.spawn_positions = length(setup_minds)
 	for(var/datum/mind/antag_mind as anything in setup_minds)
 		var/datum/job/J = SSjob.GetJob(antag_mind.current?.job)
 		J?.current_positions = max(J?.current_positions-1, 0)
 		antag_mind.current.unequip_everything()
-		SSjob.AssignRole(antag_mind.current, "Bandit")
+		SSjob.AssignRole(antag_mind.current, TITLE_RAIDER)
 		SSmapping.retainer.bandits |= antag_mind.current
 		antag_mind.add_antag_datum(/datum/antagonist/bandit)
 

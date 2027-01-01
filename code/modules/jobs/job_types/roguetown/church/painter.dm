@@ -4,8 +4,8 @@
 	flag = PAINTER
 	department_flag = DREAMERS
 	faction = "Station"
-	total_positions = 1
-	spawn_positions = 1
+	total_positions = 0
+	spawn_positions = 0
 	allowed_ages = ALL_AGES_LIST
 	allowed_patrons = list(/datum/patron/divine/abyssor)
 	quirk_restrictions = list(/datum/quirk/noble)

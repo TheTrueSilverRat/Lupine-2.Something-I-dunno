@@ -129,6 +129,7 @@
 			else
 				adjust_triumphs(-1)
 */
+/*
 		switch(job)
 			if("Grand Duke")
 				//omen gets added separately, after a few minutes
@@ -137,6 +138,7 @@
 						HU.playsound_local(get_turf(HU), 'sound/music/lorddeath.ogg', 80, FALSE, pressure_affected = FALSE)
 			if("Bishop")
 				addomen(OMEN_NOPRIEST)
+*/
 //		if(yeae)
 //			if(mind)
 //				if((mind.assigned_role == "Lord") || (mind.assigned_role == "Priest") || (mind.assigned_role == "Knight Captain") || (mind.assigned_role == "Merchant"))
@@ -196,11 +198,13 @@
 		// The conversion regenerates organs and replaces the brain, so re-fetch rather than reuse a stale ref
 		var/obj/item/organ/brain/new_brain = getorganslot(ORGAN_SLOT_BRAIN)
 		new_brain?.original_body_ref = WEAKREF(src)
+/*
 	switch(job)
 		if("Grand Duke", "Grand Duchess")
 			removeomen(OMEN_NOLORD)
 		if("Bishop")
 			removeomen(OMEN_NOPRIEST)
+*/
 
 /mob/living/carbon/human/gib(no_brain, no_organs, no_bodyparts, safe_gib = FALSE)
 	record_round_statistic(STATS_PEOPLE_GIBBED)

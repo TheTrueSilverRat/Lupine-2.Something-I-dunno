@@ -60,7 +60,7 @@ GLOBAL_LIST_INIT(nonhuman_positions, list(
 	ROLE_PAI))
 
 GLOBAL_LIST_INIT(noble_positions, list(
-	"Grand Duke",
+	TITLE_HERSIR,
 	"Baron",
 	"Consort",
 	"Suitor",
@@ -71,11 +71,11 @@ GLOBAL_LIST_INIT(noble_positions, list(
 	"Councillor",
 	"Steward",
 	"Clerk",
-	"Knight",
+	TITLE_STELLARI,
 ))
 
 GLOBAL_LIST_INIT(courtier_positions, list(
-	"Court Magician",
+	TITLE_VALA,
 	"Magicians Associate",
 	"Head Physician",
 	"Apothecary",
@@ -91,11 +91,11 @@ GLOBAL_LIST_INIT(courtier_positions, list(
 GLOBAL_LIST_INIT(garrison_positions, list(
 	"City Guard",
 	"Rookie",
-	"Warden",
+	TITLE_SKOGAMOR,
 	"Sergeant",
 	"Retainer",
 	"Veteran",
-	"Man at Arms",
+	TITLE_DRENGIR,
 	"Squire",
 	"Vanguard",
 	"Dungeoneer",
@@ -111,7 +111,7 @@ GLOBAL_LIST_INIT(garrison_positions, list(
 ))
 
 GLOBAL_LIST_INIT(church_positions, list(
-	"Bishop",
+	TITLE_PRIEST,
 	"Confessor",
 	"Acolyte",
 	"Mortician",
@@ -142,9 +142,12 @@ GLOBAL_LIST_INIT(yeoman_positions, list(
 	"Town Crier",
 	"Bathmaster",
 	"Guildmaster",
+	TITLE_HAMLET_SMITH,
 	"Guildsman",
 	"Slaver",
 	"Tailor",
+	TITLE_SMIOR,
+	TITLE_TAPSTER,
 ))
 GLOBAL_LIST_INIT(bathhouse_positions, list(
 	"Bathmaster",
@@ -174,6 +177,8 @@ GLOBAL_LIST_INIT(peasant_positions, list(
 GLOBAL_LIST_INIT(mercenary_positions, list(
 	"Grenzelhoft Mercenary",
 	"Desert Rider Mercenary",
+	TITLE_MERC,
+	TITLE_MERC_CAP,
 ))
 
 GLOBAL_LIST_INIT(youngfolk_positions, list(
@@ -193,7 +198,7 @@ GLOBAL_LIST_INIT(wanderer_positions, list(
 ))
 
 GLOBAL_LIST_INIT(villain_positions, list(
-	"Bandit",
+	TITLE_RAIDER,
 	"Wretch",
 	"Gnoll",
 	"Assassin",
@@ -227,7 +232,7 @@ GLOBAL_LIST_INIT(roguefight_positions, list(
 GLOBAL_LIST_INIT(foreign_positions, list(
 	"Adventurer",
 	"Mercenary",
-	"Bandit",
+	TITLE_RAIDER,
 	"Wretch",
 	"Inquisitor",
 	"Suitor",

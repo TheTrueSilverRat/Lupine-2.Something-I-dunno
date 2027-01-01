@@ -194,7 +194,7 @@
 
 /// TRUE if the user is a bandit, by job or antagonist datum.
 /datum/usurpation_rite/stolen_crown/proc/is_bandit(mob/living/carbon/human/user)
-	if(user.job == "Bandit")
+	if(user.job == TITLE_RAIDER)
 		return TRUE
 	if(user.mind?.has_antag_datum(/datum/antagonist/bandit))
 		return TRUE

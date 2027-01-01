@@ -45,7 +45,7 @@
 	role_category = "Adventurer"
 
 /datum/migrant_role/bandit
-	name = "Bandit"
+	name = TITLE_RAIDER
 	antag_datum = /datum/antagonist/bandit
 	advclass_cat_rolls = list(CTAG_BANDIT = 20)
 	grant_lit_torch = TRUE

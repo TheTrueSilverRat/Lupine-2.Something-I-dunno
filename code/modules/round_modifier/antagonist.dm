@@ -5,7 +5,7 @@
 	cost = 1
 	min_chaos = 1
 	max_chaos = 2 // at chaos 3 the band is always medium or high
-	job_slots = list("Bandit" = 4)
+	job_slots = list(TITLE_RAIDER = 4)
 
 /datum/round_modifier/medium_bandits
 	name = "Medium Bandits"
@@ -15,7 +15,7 @@
 	weight = 30
 	min_chaos = 2
 	incompatible = list(/datum/round_modifier/low_bandits)
-	job_slots = list("Bandit" = 7)
+	job_slots = list(TITLE_RAIDER = 7)
 
 /datum/round_modifier/low_gnolls
 	name = "Low Gnolls"
@@ -59,7 +59,7 @@
 	weight = 60 // about half of chaos 3 rounds; the rest get medium
 	min_chaos = 3
 	incompatible = list(/datum/round_modifier/medium_bandits, /datum/round_modifier/low_bandits)
-	job_slots = list("Bandit" = 10)
+	job_slots = list(TITLE_RAIDER = 10)
 
 /*
 /datum/round_modifier/werewolf

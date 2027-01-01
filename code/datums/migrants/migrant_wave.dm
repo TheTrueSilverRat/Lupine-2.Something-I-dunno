@@ -96,7 +96,7 @@
 	weight = 0
 	min_round_time = 300 MINUTES
 	is_raid = TRUE
-	spawn_landmark = "Bandit"
+	spawn_landmark = TITLE_RAIDER
 	required_roles = list(
 		/datum/migrant_role/bandit = 1,
 	)

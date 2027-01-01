@@ -1621,7 +1621,7 @@ This is the proc mobs get to turn into a ghost. Forked from ghostize due to comp
 		return list("priority" = 45, "group" = "minor", "label" = "Skeleton")
 
 	if(istype(A, /datum/antagonist/bandit))
-		return list("priority" = 50, "group" = "minor", "label" = "Bandit")
+		return list("priority" = 50, "group" = "minor", "label" = TITLE_RAIDER)
 	if(istype(A, /datum/antagonist/wretch))
 		return list("priority" = 51, "group" = "minor", "label" = "Wretch")
 	if(istype(A, /datum/antagonist/gnoll))
