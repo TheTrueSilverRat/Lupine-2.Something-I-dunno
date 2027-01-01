@@ -3,8 +3,8 @@
 	flag = MERCHANT
 	department_flag = YEOMEN
 	faction = "Station"
-	total_positions = 1
-	spawn_positions = 1
+	total_positions = 0
+	spawn_positions = 0
 	selection_color = JCOLOR_YEOMAN
 	allowed_races = ACCEPTED_RACES
 	tutorial = "You are a traveling merchant.  It’s well known there is good coin to be made in the area, especially during the winter when supply lines are snowed in.  As such, you make it an annual tradition to brave the dangers of the wilds to arrive here in the hamlet and winter over."

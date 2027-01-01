@@ -39,6 +39,9 @@
 	"Master-at-Arms",
 	"Man-at-Arms",
 	"Gatekeeper"
+	TITLE_STELLARI,
+	TITLE_DRENGIR,
+	"Test"
 	)
 	delete_after_roundstart = FALSE
 
@@ -53,7 +56,8 @@
 	"Knight Templar",
 	"Templar Sergeant",
 	"Knight Hospitaler",
-	"Hospitaler Sergeant"
+	"Hospitaler Sergeant",
+	TITLE_PRIEST
 	)
 	delete_after_roundstart = FALSE
 
@@ -117,6 +121,8 @@
 	icon_state = "arrow"
 	jobspawn_override = list(
 	"Mercenary",
+	TITLE_MERC,
+	TITLE_MERC_CAP
 	)
 	delete_after_roundstart = FALSE
 
@@ -158,11 +164,11 @@
 	icon_state = "arrow"
 
 /obj/effect/landmark/start/helms/garrison/knight
-	name = "Knight"
+	name = TITLE_STELLARI
 	icon_state = "arrow"
 
 /obj/effect/landmark/start/helms/garrison/manatarms
-	name = "Man-at-Arms"
+	name = TITLE_DRENGIR
 	icon_state = "arrow"
 
 /obj/effect/landmark/start/helms/garrison/masteratarms
@@ -174,7 +180,7 @@
 	icon_state = "arrow"
 
 /obj/effect/landmark/start/helms/church/priest
-	name = "Priest"
+	name = TITLE_PRIEST
 	icon_state = "arrow"
 
 /obj/effect/landmark/start/helms/church/inquisitor

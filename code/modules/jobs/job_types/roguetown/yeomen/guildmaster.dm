@@ -1,12 +1,12 @@
 #define GUILDMASTER_ANNOUNCEMENT_COOLDOWN (2 MINUTES)
 
 /datum/job/roguetown/guildmaster
-	title = "Master Hamlet Smith"
+	title = TITLE_HAMLET_SMITH
 	flag = GUILDMASTER
 	department_flag = YEOMEN
 	faction = "Station"
-	total_positions = 1
-	spawn_positions = 1
+	total_positions = 2
+	spawn_positions = 2
 	min_pq = 0
 	selection_color = JCOLOR_YEOMAN
 	social_rank = SOCIAL_RANK_YEOMAN
